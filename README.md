@@ -10,3 +10,7 @@ The exe is unsigned, so Windows may show a warning.
 
 ## Build
 zig cc -target x86_64-windows-gnu -O2 -s GetSerial.c -luser32 -o GetSerial.exe
+
+## Screenshot
+
+![GetSerial showing the copy option](screenshot.png)
