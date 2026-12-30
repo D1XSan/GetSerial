@@ -1,2 +1,10 @@
 # GetSerial
-Runs simple PowerShell script to obtain Windows based OS to get computer serial numbers
+A small Windows tool that shows your PC's BIOS serial number
+and lets you copy it to the clipboard.
+
+## Use
+Run GetSerial.exe, then press C to copy, or any other key to close.
+The exe is unsigned, so Windows may show a warning.
+
+## Build
+zig cc -target x86_64-windows-gnu -O2 -s GetSerial.c -luser32 -o GetSerial.exe
