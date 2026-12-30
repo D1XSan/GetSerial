@@ -1,3 +1,5 @@
+**Please note this was created using cloud based AI Tools.**
+
 # GetSerial
 A small Windows tool that shows your PC's BIOS serial number
 and lets you copy it to the clipboard.
